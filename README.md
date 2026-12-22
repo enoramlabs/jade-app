@@ -132,5 +132,5 @@ adding logic there (with table tests) over the Wails/React layer.
 
 The `@enoramlabs/jade-viewer` package is **MIT** (see
 [`packages/jade-viewer/package.json`](packages/jade-viewer/package.json)). The
-desktop app has no top-level `LICENSE` file yet — add one to make the repo's
-terms explicit.
+rest of this repository, including the desktop app, is under the **Apache License
+2.0** (see [`LICENSE`](LICENSE)).
